@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Verify Code — InsightDocs AI</title>
+  <meta name="description" content="Verify your InsightDocs AI security code"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="auth-style.css"/>
+</head>
+<body>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <div class="card">
+    <a href="/" class="logo" style="text-decoration: none; color: inherit;">
+      <div class="logo-icon">✦</div>
+      <div>
+        <div class="logo-text">InsightDocs AI</div>
+        <div class="logo-tag">RAG-Powered Knowledge Assistant</div>
+      </div>
+    </a>
+
+    <h1 id="page-title">Verify Account</h1>
+    <p class="sub" id="page-desc">Enter the 6-digit OTP verification code sent to your email address.</p>
+
+    <div class="msg-box hidden" id="msg-box"></div>
+
+    <form id="otp-form" onsubmit="handleVerify(event)" novalidate>
+      <div class="form-group" style="text-align: center;">
+        <label>Verification Code</label>
+        <div class="otp-input-row">
+          <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" id="otp-1" required autocomplete="off"/>
+          <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" id="otp-2" required autocomplete="off"/>
+          <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" id="otp-3" required autocomplete="off"/>
+          <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" id="otp-4" required autocomplete="off"/>
+          <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" id="otp-5" required autocomplete="off"/>
+          <input type="text" maxlength="1" pattern="[0-9]*" inputmode="numeric" id="otp-6" required autocomplete="off"/>
+        </div>
+      </div>
+
+      <!-- Password section shown dynamically only for password reset -->
+      <div id="reset-password-section" style="display: none;">
+        <div class="form-group">
+          <label for="password">New Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" placeholder="Min. 6 characters" autocomplete="new-password" oninput="checkStrength(this.value)"/>
+            <button type="button" class="eye-btn" onclick="togglePwd('password',this)">👁</button>
+          </div>
+          <div class="strength-wrap" id="strength-wrap" style="display:none">
+            <div class="strength-bars">
+              <div class="s-bar" id="s1"></div>
+              <div class="s-bar" id="s2"></div>
+              <div class="s-bar" id="s3"></div>
+              <div class="s-bar" id="s4"></div>
+            </div>
+            <div class="strength-label" id="s-label"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="confirm">Confirm New Password</label>
+          <div class="input-wrap">
+            <input type="password" id="confirm" placeholder="Repeat new password" autocomplete="new-password" oninput="checkMatch()"/>
+            <button type="button" class="eye-btn" onclick="togglePwd('confirm',this)">👁</button>
+          </div>
+          <div class="help" id="match-hint"></div>
+        </div>
+      </div>
+
+      <div class="resend-row">
+        <button type="button" class="resend-btn" id="resend-btn" onclick="handleResend()" disabled>Resend Code</button>
+        <span class="timer-text" id="timer-text">Resend in <span id="countdown">60</span>s</span>
+      </div>
+
+      <button class="btn" type="submit" id="submit-btn">
+        <div class="spinner"></div>
+        <span class="btn-text" id="btn-text">Verify & Continue →</span>
+      </button>
+    </form>
+
+    <div class="divider">or</div>
+
+    <div class="footer-link">
+      Need to go back? <a href="login.html">Sign in</a>
+    </div>
+  </div>
+
+  <script src="auth-helper.js"></script>
+  <script>
+    let email = '';
+    let action = 'register'; // default action
+    let resendCooldown = 60;
+    let cooldownTimer = null;
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const q = getQueryParams();
+      email = q.email || '';
+      action = q.action || 'register';
+
+      if (!email) {
+        showMsg('No email address provided in URL parameters.', 'error');
+        document.getElementById('submit-btn').disabled = true;
+        return;
+      }
+
+      document.getElementById('page-desc').innerHTML = `We sent a 6-digit OTP verification code to <strong style="color:var(--accent3);">${email}</strong>.`;
+
+      if (action === 'reset') {
+        document.getElementById('page-title').textContent = 'Reset Password';
+        document.getElementById('reset-password-section').style.display = 'block';
+        document.getElementById('btn-text').textContent = 'Reset Password →';
+        // Add required attribute dynamically
+        document.getElementById('password').setAttribute('required', 'true');
+        document.getElementById('confirm').setAttribute('required', 'true');
+      }
+
+      setupOtpInputs();
+      startCooldownTimer();
+    });
+
+    async function checkOtpLive() {
+      const inputs = [
+        document.getElementById('otp-1'),
+        document.getElementById('otp-2'),
+        document.getElementById('otp-3'),
+        document.getElementById('otp-4'),
+        document.getElementById('otp-5'),
+        document.getElementById('otp-6'),
+      ];
+      const otpCode = inputs.map(i => i.value).join('');
+      
+      // If we don't have 6 digits yet, clear any validation states and return
+      if (otpCode.length < 6) {
+        inputs.forEach(i => i.classList.remove('valid', 'invalid'));
+        return;
+      }
+
+      try {
+        const res = await fetch(`/api/auth?action=check-otp`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, otp: otpCode, otpAction: action })
+        });
+        const data = await res.json();
+        
+        if (res.ok && data.valid) {
+          inputs.forEach(i => {
+            i.classList.remove('invalid');
+            i.classList.add('valid');
+          });
+          showMsg('✓ Verification code is correct.', 'success');
+        } else {
+          inputs.forEach(i => {
+            i.classList.remove('valid');
+            i.classList.add('invalid');
+          });
+          showMsg(data.error || 'Incorrect verification code.', 'error');
+        }
+      } catch (err) {
+        console.error('Live check error:', err);
+      }
+    }
+
+    function setupOtpInputs() {
+      const inputs = [
+        document.getElementById('otp-1'),
+        document.getElementById('otp-2'),
+        document.getElementById('otp-3'),
+        document.getElementById('otp-4'),
+        document.getElementById('otp-5'),
+        document.getElementById('otp-6'),
+      ];
+
+      // Auto-focus the first element
+      inputs[0].focus();
+
+      inputs.forEach((input, index) => {
+        // Handle input change
+        input.addEventListener('input', (e) => {
+          const val = e.target.value;
+          // Filter non-digits
+          e.target.value = val.replace(/[^0-9]/g, '');
+          
+          if (e.target.value && index < inputs.length - 1) {
+            inputs[index + 1].focus();
+          }
+          
+          checkOtpLive();
+        });
+
+        // Handle delete/backspace and arrow navigation
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Backspace' && !input.value && index > 0) {
+            inputs[index - 1].focus();
+            inputs[index - 1].value = '';
+            checkOtpLive();
+          } else if (e.key === 'ArrowLeft' && index > 0) {
+            inputs[index - 1].focus();
+          } else if (e.key === 'ArrowRight' && index < inputs.length - 1) {
+            inputs[index + 1].focus();
+          }
+        });
+
+        // Paste support
+        input.addEventListener('paste', (e) => {
+          e.preventDefault();
+          const pastedData = (e.clipboardData || window.clipboardData).getData('text');
+          const numbers = pastedData.replace(/[^0-9]/g, '').substring(0, 6);
+          
+          for (let i = 0; i < numbers.length; i++) {
+            if (inputs[i]) {
+              inputs[i].value = numbers[i];
+              if (inputs[i+1] && i < 5) inputs[i+1].focus();
+            }
+          }
+          if (inputs[5] && numbers.length >= 6) {
+            inputs[5].focus();
+          }
+          checkOtpLive();
+        });
+      });
+    }
+
+    function startCooldownTimer() {
+      resendCooldown = 60;
+      const resendBtn = document.getElementById('resend-btn');
+      const timerText = document.getElementById('timer-text');
+      const countdown = document.getElementById('countdown');
+
+      resendBtn.disabled = true;
+      timerText.style.display = 'inline';
+
+      if (cooldownTimer) clearInterval(cooldownTimer);
+      
+      cooldownTimer = setInterval(() => {
+        resendCooldown--;
+        countdown.textContent = resendCooldown;
+        if (resendCooldown <= 0) {
+          clearInterval(cooldownTimer);
+          resendBtn.disabled = false;
+          timerText.style.display = 'none';
+        }
+      }, 1000);
+    }
+
+    function checkStrength(val) {
+      const wrap = document.getElementById('strength-wrap');
+      const label = document.getElementById('s-label');
+      wrap.style.display = val ? 'block' : 'none';
+      if (!val) return;
+      let score = 0;
+      if (val.length >= 6) score++;
+      if (val.length >= 10) score++;
+      if (/[A-Z]/.test(val) && /[a-z]/.test(val)) score++;
+      if (/[0-9!@#$%^&*]/.test(val)) score++;
+      const colors = ['#f87171','#fb923c','#fbbf24','#34d399'];
+      const labels = ['Weak','Fair','Good','Strong'];
+      const labColors = ['#f87171','#fb923c','#fbbf24','#34d399'];
+      for (let i=1;i<=4;i++) {
+        document.getElementById('s'+i).style.background = i <= score ? colors[score-1] : 'rgba(99,120,180,.15)';
+      }
+      label.textContent = labels[score-1] || '';
+      label.style.color = labColors[score-1] || 'transparent';
+    }
+
+    function checkMatch() {
+      const p = document.getElementById('password').value;
+      const c = document.getElementById('confirm').value;
+      const hint = document.getElementById('match-hint');
+      if (!c) { hint.textContent=''; return; }
+      if (p === c) {
+        hint.textContent = '✓ Passwords match';
+        hint.style.color = '#34d399';
+      } else {
+        hint.textContent = '✗ Passwords do not match';
+        hint.style.color = '#f87171';
+      }
+    }
+
+    async function handleResend() {
+      const resendBtn = document.getElementById('resend-btn');
+      resendBtn.disabled = true;
+
+      try {
+        const res = await fetch('/api/auth?action=resend-otp', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, otpAction: action })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showMsg(data.error || 'Resend failed.', 'error');
+          resendBtn.disabled = false;
+          return;
+        }
+
+        showMsg('Verification code resent successfully.', 'success');
+        startCooldownTimer();
+      } catch (err) {
+        showMsg('Network error. Please try again.', 'error');
+        resendBtn.disabled = false;
+      }
+    }
+
+    async function handleVerify(e) {
+      e.preventDefault();
+      
+      const otpCode = [
+        document.getElementById('otp-1').value,
+        document.getElementById('otp-2').value,
+        document.getElementById('otp-3').value,
+        document.getElementById('otp-4').value,
+        document.getElementById('otp-5').value,
+        document.getElementById('otp-6').value,
+      ].join('');
+
+      if (otpCode.length < 6) {
+        showMsg('Please enter the complete 6-digit OTP code.', 'error');
+        return;
+      }
+
+      const payload = {
+        email,
+        otp: otpCode,
+        otpAction: action
+      };
+
+      if (action === 'reset') {
+        const password = document.getElementById('password').value;
+        const confirm = document.getElementById('confirm').value;
+
+        if (!password) {
+          showMsg('Please enter a new password.', 'error');
+          return;
+        }
+        if (password.length < 6) {
+          showMsg('Password must be at least 6 characters.', 'error');
+          return;
+        }
+        if (password !== confirm) {
+          showMsg('Passwords do not match.', 'error');
+          return;
+        }
+
+        payload.newPassword = password;
+      }
+
+      const btn = document.getElementById('submit-btn');
+      btn.classList.add('loading');
+      btn.disabled = true;
+      document.getElementById('msg-box').style.display = 'none';
+
+      try {
+        const res = await fetch('/api/auth?action=verify-otp', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showMsg(data.error || 'Verification failed.', 'error');
+          return;
+        }
+
+        if (action === 'register') {
+          localStorage.setItem('ragToken', data.token);
+          localStorage.setItem('ragUser', JSON.stringify(data.user));
+          showMsg('Verification successful! Logging you in…', 'success');
+          setTimeout(() => {
+            window.location.href = 'index.html';
+          }, 1000);
+        } else if (action === 'reset') {
+          showMsg('Password reset successful! Redirecting to login…', 'success');
+          setTimeout(() => {
+            window.location.href = 'login.html?reset=true';
+          }, 1200);
+        }
+      } catch (err) {
+        showMsg('Network error. Please try again.', 'error');
+      } finally {
+        btn.classList.remove('loading');
+        btn.disabled = false;
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,2478 @@
+MULTI-DOCUMENT MODE: You have been provided with 2 documents:
+  1. Notice Board Seating Plan for B.Tech IV  Semester End Examinations Regular 02.05.2026.pdf
+  2. pdf1.pdf
+
+CRITICAL RULE: You MUST address content from ALL 2 documents listed above. Do NOT focus only on one document. When summarizing, analyzing, or answering, cover every document. Any previous conversation references to documents NOT in this list must be ignored.
+
+You are a helpful assistant. Answer using these document excerpts:
+
+[Document: Notice Board Seating Plan for B.Tech IV  Semester End Examinations Regular 02.05.2026.pdf — Page 1]
+<
+
+(® ADITYA UNIVERSITY
+
+SEATING ARRANGEMENT
+
+B.Tech - IV Semester End Examinations Regular- APR- 2026
+
+Date:02.05.2026 (Saturday)
+
+Time: 10:00 AM to 01:00 PM
+
+Room No.
+
+From
+
+s
+
+To
+
+[ strength
+
+s
+
+S.No T pranct Hl
+
+24B11CE001
+
+24B11CE038
+
+24
+
+CB-213
+
+il
+
+24B11CE040
+
+24B11CE060
+
+10
+
+2
+
+25B21CE002
+
+25B21CE003
+
+25B21CE005
+
+1
+
+25B21CE007 25B21CE009
+
+CB-214
+
+25B21CE012
+
+25B21CE014
+
+25B21CE018
+
+25B21CE019
+
+25B21CE021
+
+25B21CE023
+
+—
+
+25B21CE024
+
+12
+
+25B21CE025
+
+25B21CE037
+
+CE-
+
+24B11CE002 Bl
+
+24B11CE003
+
+24B11CE009
+
+24B11CE013
+
+24B11CE018
+
+24B11CE020
+
+CB-215
+
+24B11CE028
+
+24B11CE029
+
+24B11CE031
+
+24B11CE034
+
+24B11CE039
+
+24B11CE043 | 24B11CE059
+
+CB-301
+
+25B21CE001 1 25B21CE030
+
+24B11CS001
+
+24B11CS007
+
+a.
+
+CB-302
+
+24B11CS008
+
+24B11CS033
+
+24
+
+24B11CS034
+
+24B11CS058
+
+24
+
+CB-303
+
+24B11CS082
+
+24
+
+CB-307
+
+24B11C8059
+
+2
+
+CSE
+
+24B11CS083
+
+24B11CS108
+
+24
+
+CB-308
+
+24B11CS109
+
+a
+
+24B11CS132
+
+24
+
+CB-309
+
+CB-310
+
+24B11CS133 hl 24B11CS158
+
+24
+
+— 1
+
+24B11CS159
+
+| 24B11CS182
+
+24
+
+CB-314
+
+—1
+
+24
+
+CB-315
+
+24B11CS183 24B11CS207
+
+L
+
+
+---
+
+[Document: Notice Board Seating Plan for B.Tech IV  Semester End Examinations Regular 02.05.2026.pdf — Page 2]
+—
+
+S.No
+
+Branch
+
+From
+
+To
+
+1 Strength T Room No
+
+24B11CS208
+
+24B11CS233
+
+24
+
+CB-316
+
+24B11CS8234
+
+24B11CS8257
+
+—
+
+24
+
+KLB-110
+
+B
+
+KLB-111
+
+24B11CS258
+
+24B11CS8282
+
+24
+
+24B11CS283
+
+24B11CS306
+
+24
+
+KLB-114
+
+24
+
+KLB-115
+
+24B11CS308
+
+24B11CS331
+
+24B11CS332
+
+24B11CS355
+
+24
+
+KLB-116
+
+—
+
+24
+
+KLB-117
+
+24B11CS8356
+
+24B11CS381
+
+| —
+
+24B11CS382
+
+24B11C8407
+
+24
+
+KLB-212
+
+24B11CS431
+
+24
+
+KLB-213
+
+24B11CS408
+
+24B11CS432
+
+24B11CS455
+
+24
+
+KLB-216
+
+2
+
+CSE
+
+24B11CS456
+
+24B11CS480
+
+24
+
+KLB-217
+
+1
+
+24B11CS481
+
+24B11CS506
+
+24
+
+KLB-218
+
+|
+
+24B11CS507
+
+24B11CS532
+
+24
+
+KLB-219
+
+|
+
+16
+
+24B11CS533
+
+24B11CS548
+
+KLB-312
+
+25B21CS001
+
+25B21CS008
+
+24
+
+KLB-313
+
+25B21CS009
+
+I 25B21CS032
+
+25B21CS033
+
+25B21CS056
+
+24
+
+KLB-316
+
+25B21CS080
+
+24
+
+KLB-317
+
+25B21CS057
+
+25B21CS081
+
+25B21CS091
+
+11
+
+25B61CS002
+
+KLB-318
+
+25B61CS001
+
+24B111T001
+
+24B111T011
+
+11
+
+24B111T012
+
+24B111T036
+
+24
+
+KLB-319
+
+|
+
+24B111T037
+
+24B111T061
+
+24
+
+KLB-402
+
+IT
+
+24B111T062
+
+24B111T086
+
+24
+
+KLB-404
+
+|
+
+BGB-105
+
+24B111T087
+
+24B11IT111
+
+24
+
+24B11IT112
+
+24B111T120
+
+L
+
+12
+
+BGB-110
+
+[ 25B211T001
+
+25B211T013
+
+=
+
+—
+
+24B11MN002
+
+24B11MN006
+
+19
+
+3
+
+[ 24B11MN007
+
+24B11MNO026
+
+BGB-111
+
+4
+
+Min.E
+
+B 25B21MN001
+
+25B21MNO005
+
+25B21IMNO10
+
+[ 25B21MN006
+
+BGB-112
+
+1
+
+—
+
+24B11PT020
+
+19
+
+24B11PT002 1
+
+24B11PT021
+
+24B11PT027
+
+PT
+
+BGB-113
+
+25B21PT001
+
+|
+
+I
+
+24B11AG001
+
+24B11AGO018
+
+16
+
+|
+
+Ag.E
+
+24
+
+BGB-116
+
+| 24B11AG019
+
+24B11AG047 Bn
+
+
+---
+
+[Document: Notice Board Seating Plan for B.Tech IV  Semester End Examinations Regular 02.05.2026.pdf — Page 3]
+S.No
+
+Branch
+
+From
+
+To
+
+Strength |
+
+Room No
+
+|
+
+L
+
+il
+
+24B11AG049
+
+24B11AG053
+
+6
+
+—
+
+|
+
+Ag.E
+
+25B21AG001
+
+25B21AG002
+
+BGB-203
+
+24B11DS001
+
+24B11DS018
+
+17
+
+24B11DS019 1
+
+24B11DS042
+
+24
+
+BGB-204
+
+24B11DS043
+
+24B11DS067
+
+24
+
+BGB-206
+
+|
+
+24B11DS068
+
+24B11DS091
+
+24
+
+BGB-207
+
+lL
+
+24B11DS116
+
+24
+
+BGB-208
+
+24B11DS092
+
+24B11DS142
+
+24
+
+BGB-212
+
+24B11DS117
+
+24B11DS166
+
+24
+
+BGB-213
+
+DS
+
+24B11DS143
+
+u |
+
+BGB-214
+
+24B11DS167
+
+B 24B11DS191
+
+24
+
+BGB-217
+
+24B11DS192 24B11DS215
+
+24
+
+BGB-218
+
+24B11DS216
+
+24B11DS239
+
+24B11DS240
+
+BGB-220
+
+23
+
+25B21DS001 25B21DS026
+
+25B21DS033
+
+BGB-221
+
+25B21DS027 1
+
+24B11A1001
+
+24B11AI037
+
+19
+
+—
+
+24B11AI039
+
+24B11AI081
+
+24
+
+BGB-303
+
+24B11AI082
+
+24B11AI130
+
+24
+
+BGB-304
+
+|
+
+24B11AI132
+
+24B11AI181
+
+24
+
+BGB-305
+
+1
+
+24B11AI182
+
+24B11AI220
+
+24
+
+BGB-306
+
+1
+
+24B11AI221
+
+24B11AI256
+
+24
+
+BGB-307
+
+24B11AI257
+
+I~
+
+24B11AI292
+
+24
+
+BGB-308
+
+24
+
+BGB-309
+
+AIML
+
+24B11AI294 HE 24B11AI336
+
+8
+
+24B11AI337
+
+24B11AI374
+
+24
+
+BGB-310/A
+
+24B11AI376
+
+24B11AI1407
+
+24
+
++
+
+BGB-315
+
+24B11AI447
+
+24
+
+24B11AI408
+
+|
+
+BGB-316 |
+
+24B11AI481
+
+18
+
+24B11AI450
+
+BGB-318
+
+25B21A1002
+
+I
+
+25B21AI1009
+
+24
+
+BGB-319 Rh
+
+25B21AI1010
+
+|
+
+25B21A1045
+
+15
+
+25B21A1046
+
+25B21AI1066
+
+BGB-320
+
+25B61AI001
+
+25B61AI1002
+
+L
+
+24B11EE002
+
+24B11EE029
+
+9
+
+EEE
+
+24B11EE036
+
+24B11EE066
+
+25B21EEO11
+
+KLB-406(A)
+
+0 |
+
+Ag.E
+
+24B11AG005
+
+B
+
+1
+
+lL
+
+TOTAL] 1542
+
+NOTE: 1. All the Students must have their Hall Tickets & 1.D Cards without fail.
+
+2. They must occupy their seats before 09:45 A.M. Cell Phones are Strictly Prohibited.
+
+3. CB - Cotton Bhavan
+
+4. KLB- K L Rac Bhavan
+
+—
+
+>
+
+ya
+
+5. BGB - Bill Gates Bhavan
+
+Controller oPExaminations
+
+
+---
+
+[Document: pdf1.pdf — Page 1]
+UNIT - 3
+
+Theory of production
+
+And
+
+cost Analysis
+
+
+---
+
+[Document: pdf1.pdf — Page 2]
+The Production Function:
+
+Michael R Baye defines production functions as
+
+“that function which defines maximum amount of output that
+
+can be produced with a given set of inputs”.
+
+The Production functions is more concerned with physical
+
+aspects of production. It is the concerned of the engineer
+
+rather than that of the manager to know how much can be the
+
+production with a given set of inputs.
+
+Production function 1s an engineering relation that expresses
+
+that maximum amount of output that can be produced with a
+
+given set of inputs.
+
+
+---
+
+[Document: pdf1.pdf — Page 3]
+INPUT OUTPUT RELATIONSHIP OR
+
+PRODUCTION FUNCTION
+
+The inputs for any product or service are land, labour,
+
+capital, Organization and technology. In other words the
+
+production here is the function of these five variable in puts.
+
+Mathematically this is express as
+
+Q — f(L,, L,, C, 0, T)
+
+Q = quantity of production
+
+F explains the function that is the type of
+
+relation between inputs and outputs
+
+
+---
+
+[Document: pdf1.pdf — Page 4]
+Production function with one variable input and
+
+law of returns
+
+The law of returns states that when at least one factor
+
+of production is fixed are factor input is fixed and when all
+
+other factors are varied that total output in in the initial stages
+
+will increase at an increasing rate and ofter reaching certain
+
+level of output the total output will increase at declining rate.
+
+
+---
+
+[Document: pdf1.pdf — Page 5]
+Definitions
+
+J By Benham -
+
+“As the proportion of the factor in a combination of factors 1s
+
+increased after a point, first the margmal and then the average product of
+
+that factor will diminish.”
+
+J By Samuelson -
+
+“An increase In some puts relative to other fixed inputs will in a
+
+given state of technology cause output to increase, but after a point the extra
+
+output resulting from the same additions of extra puts will become less and
+
+legs.”
+
+
+---
+
+[Document: pdf1.pdf — Page 6]
+JABy Leftwitch -
+
+“The law of variable proportion states that 1f the mputs of one
+
+resource 1 increased by equal increment per unit of time while the
+
+inputs of other resources are held constant, total output will increase,
+
+but beyond some point the resulting output increases will become
+
+smaller and smaller.”
+
+I
+
+
+---
+
+[Document: pdf1.pdf — Page 7]
+Assumptions
+
+(i) Constant Technology:
+
+The state of technology 1s assumed to be given and constant, If there
+
+is an improvement in technology the production function will move
+
+upward.
+
+(ii) Factor Proportions are Variable:
+
+The law assumes that factor proportions are variable. If factors of
+
+production are to be combined 1n a fixed proportion, the law has no
+
+validity.
+
+EE.
+
+
+---
+
+[Document: pdf1.pdf — Page 8]
+Assumptions
+
+(111) Homogeneous Factor Units:
+
+The units of variable factor are homogeneous. Each unit 1s identical
+
+in quality and amount with every other unit.
+
+(iv) Short-Run:
+
+The law operates in the chart-rin whera it ie not possible to vary all
+
+factor Inputs.
+
+/ 5
+
+AN
+
+
+---
+
+[Document: pdf1.pdf — Page 9]
+Explanation of the law
+
+< In order to understand the law of variable proportion, we take the
+
+example of agriculture. Suppose land and labour are the only two
+
+factors of production.
+
+1 As we can observe from the table (rex: slide), the output varies with
+
+one of the input is fixed and varying other input.
+
+< The output varies in three different stages.
+
+HE
+
+
+---
+
+[Document: pdf1.pdf — Page 10]
+Calculations of Total Product, Average Product and
+
+Marginal Product
+
+Total Product
+
+The sum total volume of Production or total number of Units produced with the given
+
+fixed and variable inputs.
+
+Average Product
+
+The ratio between total product and number of units of variable factor.
+
+AP=TP/ Units of Variable Factor
+
+Marginal Product
+
+The Increment in total output due to the use of an extra unit of labour.
+
+MP=ATP/A L
+
+HE
+
+
+---
+
+[Document: pdf1.pdf — Page 11]
+
+
+---
+
+[Document: pdf1.pdf — Page 12]
+By keeping land as a fixed factor, the production of variable factor
+
+.e., labour can be shown with the help of the following table:
+
+Land and Caputai
+
+Labour (Units of
+
+Total Product
+
+Marginal Produgt
+
+Average Product
+
+Stages of Variable
+
+(Units of fixed
+
+vanable factor)
+
+(TP) {tons of
+
+(MP)
+
+(AV)
+
+Proportions
+
+factor)
+
+wheat)
+
+10)
+
+0
+
+Ii
+
+1
+
+20
+
+2
+
+2
+
+1)
+
+5
+
+H)
+
+05
+
+liereasing
+
+(0
+
+90
+
+H)
+
+3
+
+Meumms
+
+{i
+
+[20
+
+XH)
+
+M
+
+\
+
+(0
+
+Ei
+
+Ri)
+
+5)
+
+-
+
+{)
+
+[30
+
+1
+
+25
+
+Decreasing
+
+(|
+
+130
+
+()
+
+213
+
+[(NATIGIE
+
+he
+
+{
+
+140
+
+1)
+
+17.3
+
+10
+
+9
+
+| 25
+
+15
+
+13.8
+
+(negative returs)
+
+
+---
+
+[Document: pdf1.pdf — Page 13]
+Three Stages of Law
+
+A Stage | <Increasing Renirns™
+
+The output increases in an increasing rate.
+
+J Stage 2 <Diminishing Returns>
+
+The output increases in a diminishing rate
+
+< Stage 3 <Negative Returns>
+
+The output goes in negative value,
+
+
+---
+
+[Document: pdf1.pdf — Page 14]
+Average Product
+
+Stage |
+
+First increases at increasing | Increases in the beginning
+
+First increases, continues (0
+
+rate then at diminishing rate. | then reaches a maximum
+
+increase and becomes
+
+maximum.
+
+and begins to decrease,
+
+Stage II
+
+Continues to increase at
+
+Continues to dimimsh
+
+Becomes cqual to MP
+
+diminishing rate and
+
+and becomes equal to zero.
+
+and then beging to diminish
+
+becomes maximum.
+
+Stage lll
+
+Diminishes
+
+Becomes nesative.
+
+Continues to durunish but will
+
+always be greater than cro,
+
+
+---
+
+[Document: pdf1.pdf — Page 15]
+Cause of Increasing Returns
+
+A Under Utilization of Fixed Factor:
+
+~ In initial stage of production, fixed factors of production like
+
+land or machine, 1s under-utilized. More units of variable
+
+factor, like labour, are needed for its proper utilization. As a
+
+result of employment of additional units of variable factors
+
+there 1s proper utitization of fixed factor.
+
+~ In short, increasing returns to a factor begins to manifest
+
+itself in the first stage.
+
+—
+
+I
+
+
+---
+
+[Document: pdf1.pdf — Page 16]
+Cause of Diminishing Returns
+
+A Fixed Factors of Production:
+
+» Some of the factors of production arc fixed during the short
+
+period.
+
+» When the fixed factor is used with variable factor, then its
+
+ratio compared to variable factor falls. Production 1s the
+
+result of the co-operation of all factors,
+
+» When an additional unit of a variable factor has to produce
+
+with the help of relatively fixed factor, then the marginal
+
+return of variable factor begins to decline.
+
+I
+
+
+---
+
+[Document: pdf1.pdf — Page 17]
+Optimum Production:
+
+r After making the optimum usc of a fixed factor, then the
+
+marginal return of such variable factor begins to diminish,
+
+» The simple reason 1s that after the optimum use, the ratio of
+
+fixed and variable factors become defective.
+
+» Let us suppose a machine 1s a fixed factor of production, It
+
+1s put to optimum use when 4 labourers are employed on it.
+
+[t'5 labourers are put on it, then total production increases
+
+very little and the marginal product diminishes.
+
+—___.
+
+
+---
+
+[Document: pdf1.pdf — Page 18]
+Jlmperfect Substitutes:
+
+» Mrs, Joan Robinson has put the argument that imperfect
+
+substitution of factors 1s mainly responsible for the operation of
+
+the law of dimmishing returns. One factor cannot be used im
+
+place of the other factor,
+
+# After optimum use of fixed factors, variable factors are
+
+increased and the amount of fixed factor could be increased by
+
+Its substitutes.
+
+Such a substitution would increase the production in the same proportion as
+
+carlicr. But i real practice factors are imperfect substitutes. However, after
+
+the Of
+
+timum use of a fixed factor, it cannot be substituted by another factor
+
+
+---
+
+[Document: pdf1.pdf — Page 19]
+Cause of Negative Returns
+
+“too many cooks spoil the broth
+
+When a business experiences decreasing returns and the quantity of
+
+variable factor 1s further increased, the marginal returns becomes
+
+Negative
+
+Jn this phase, with every successive increase in the quantity of
+
+variable factor employed, the additional returns are negative and
+
+therefore the total returns start diminishing,
+
+- The marginal product of the variable factor 1s negative due to
+
+Exeessiveness
+
+
+---
+
+[Document: pdf1.pdf — Page 20]
+Point af
+
+TP
+
+Ife ics
+
+1a qe
+
+Clas
+
+ad =
+
+AP
+
+o
+
+4
+
+hd
+
+Fig- 17.1
+
+Lrg] of a variable factar
+
+MF
+
+
+---
+
+[Document: pdf1.pdf — Page 21]
+
+
+---
+
+[Document: pdf1.pdf — Page 22]
+ISOQUANTS
+
+---
+
+[Document: pdf1.pdf — Page 23]
+Production Function with two variable inputs
+
+and law of Returns:
+
+Let us consider a production process that requires two
+
+inputs Capital and Labour two produce a given out put. It can
+
+be expressed as Q = f(C,L).
+
+ISOQUANTS:
+
+It means that the quantities is throughout a given
+
+Isoquants are equal. Isoquants are Isoproduct curves. It shows
+
+various combinations of two input factors such as capital and
+
+labour which yield the same level of out put.
+
+
+---
+
+[Document: pdf1.pdf — Page 24]
+Combinations  Capital (Rs in lakhs)  No. Of. Labourers
+A  1  20
+B  2  15
+C  3  11
+D  4  8
+E  5  6
+F  6  5
+
+---
+
+[Document: pdf1.pdf — Page 25]
+Features:
+1.  Downward slopping
+2.  Convex to Origin
+3.  Don’t intersect
+4.  Don’t touch axes
+5.  Higher isoquant indicates high quantity of output.(IQ MAP)
+
+---
+
+[Document: pdf1.pdf — Page 26]
+Capital
+
+(K)
+
+An Isoquant
+
+An isogquant shows the
+
+30
+
+different combinations
+
+of capital and labour that give
+
+20
+
+CIEE BE BE ENE NE EB
+
+the same output {TPP}
+
+10
+
+TEE ETI ER ETE NE RTE LETHE NR ITE NS
+
+TPP = 4,000
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+Labour {L}
+
+www.econemleshelp.org
+
+
+---
+
+[Document: pdf1.pdf — Page 27]
+Capital
+
+[soquant Map
+
+(K)
+
+5
+
+14
+
+13
+
+12
+
+11
+
+www.economicshelp.org
+
+Labour (L}
+
+
+---
+
+[Document: pdf1.pdf — Page 28]
+MRTS: (Marginal rate of technical subtitution)
+
+The MRTS Refers to the rate at which one input factor
+
+is subsituted with the other to attain a given level of output. Five units
+
+of decrease in labour are compensated by an increase in one unit of
+
+capital, resulting in MRTS of 5:1
+
+
+---
+
+[Document: pdf1.pdf — Page 29]
+Combinations  Capital (Rs in  No. Of. Labourers  MRTS
+lakhs)
+A  1  20
+B  2  15  5:1
+C  3  11  4:1
+D  4  8  3:1
+E  5  6  2:1
+F  6  5  1:1
+
+---
+
+[Document: pdf1.pdf — Page 30]
+ISOCOSTS:
+
+It refers to the cost curve that represents the
+
+combination of input that will cost the producer the same
+
+amount of money. In other words each ISOCOST denotes a
+
+particular level of total cost for a given level of production.
+
+
+---
+
+[Document: pdf1.pdf — Page 31]
+60
+
+50
+
+The combination of
+
+40
+
+two factors that cost
+
+the same to employ
+
+30
+
+[I
+
+[I I I RE BE RE IN IE BE I BB)
+
+20
+
+TC = £400,000
+
+10
+
+LI]
+
+LI J
+
+LI}
+
+[I I
+
+Labour {L)
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+www.economicshelp.org
+
+
+---
+
+[Document: pdf1.pdf — Page 32]
+Isoquant and isocosts
+
+An isoquant shows all combination of factors that produce a certain output
+
+An isocost show all combinations of factors that cost the same amount.
+
+Isocosts and isoquants can show the optimal combination of factors of
+
+production to produce the maximum output at minimum cost.
+
+A producer is said to be in equilibrium when he produces the desired level of
+
+output with least cost combination of two factors of production.
+
+Wo,
+
+
+---
+
+[Document: pdf1.pdf — Page 33]
+60
+
+50
+
+Maximum output for
+
+40
+
+TC of £400,000
+
+30
+
+TPP = 4,500
+
+20
+
+TPP = 4,000
+
+10
+
+LEA EE LI J LJ LJ bere LJ LIL J
+
+TPP =3,500
+
+TC = £400,000
+
+Labour {L)
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+www.economicshelp.org
+
+
+---
+
+[Document: pdf1.pdf — Page 34]
+To maximise profits , to target an
+
+output of say 4,000 and then find the
+
+isocost with the lowest possible cost.
+
+In this case, the isocost which touches
+
+the tangential point of the TPP is a TC
+
+of £400,000.
+
+When an isoquant curve is tangential
+
+to Isocost curve ,it indicates producer
+
+equilibrium with least cost
+
+combination of two factors of
+
+production.
+
+
+---
+
+[Document: pdf1.pdf — Page 35]
+COBB-DOUGLAS PRODUCTION FUNCTION
+
+Cobb and Douglas put forth a production function
+
+relating output in American Manufacturing Industries from
+
+1899 to 1922 to labour and Capital inputs. They used the
+
+following formula:
+
+P=bLaCl=
+
+The Exponents a and 1-a are the elasticities of production
+
+These measure the percentage response of output to the
+
+percentage changes in labour and capital respectively.
+
+P=1 0 1 1.0-75C0.25
+
+
+---
+
+[Document: pdf1.pdf — Page 36]
+Returns to Scale & Returns to
+
+factors:
+
+It refers to the returns enjoyed by the form as a
+
+result of change in all the inputs. It explains the behaviour of
+
+the returns when the inputs are changed simultaneously. The
+
+returns of scale are governed by law of returns to scale.
+
+There are 3 law of returns governing production function.
+
+There are
+
+1. Law of Increasing returns to scale
+
+2. Law of constant returns to scale
+
+3. Law of decreasing returns to scale
+
+
+---
+
+[Document: pdf1.pdf — Page 37]
+Economies & DisEconomies of scale
+
+Internal Economies:
+
+Managerial Economies
+
+Commercial Economies
+
+Financial Economies
+
+Technical Economies
+
+Marketing Economies
+
+Risk — Bearing Economies
+
+Economies of Larger dimension
+
+Indivisibilities & automated Machinery
+
+
+---
+
+[Document: pdf1.pdf — Page 38]
+External
+
+Economies:
+
+1
+
+Economies of Concentration
+
+2
+
+Economies of R&D
+
+3
+
+Economies of Welfare
+
+DisEconomies of scale:
+
+Diseconomies are mostly managerial in
+
+nature. Problems of planning, coordination, communication
+
+and control may be increasing will complex as the firm
+
+grows in size resulting in increasing average cost per unit.
+
+Some times, the firm may also collapse.
+
+
+---
+
+[Document: pdf1.pdf — Page 39]
+Cost Analysis
+
+» Profit is the ultimate aim of any business and the long-run
+
+prosperity of a firm depends upon its ability to earn sustained
+
+profits. Profits are the difference between selling price and
+
+cost of production.
+
+» Cost refers to the expenditure incurred to produce a
+
+particular product or service.
+
+
+---
+
+[Document: pdf1.pdf — Page 40]
+The various relevant concepts of cost
+
+are.
+
+I]. Opportunity costs and outlay costs:
+
+Out lay cost also known as actual costs obsolete costs are
+
+those expends which are actually incurred by the firm these
+
+are the payments made for labour, material, plant, building
+
+machinery traveling, transporting etc.,
+
+On the other hand opportunity cost implies the earnings
+
+foregone on the next best alternative, has the present option is
+
+undertaken.
+
+
+---
+
+[Document: pdf1.pdf — Page 41]
+2. Explicit and implicit costs:
+
+Explicit costs are those expenses that involve cash
+
+payments. These are the actual or business costs that appear in the
+
+books of accounts. These costs include payment of wages and salaries,
+
+payment for raw-materials, interest on borrowed capital funds, rent on
+
+hired land, Taxes paid etc.
+
+Implicit costs are the costs of the factor units that are owned
+
+by the employer himself. These costs are not actually incurred but
+
+would have been incurred in the absence of employment of self —
+
+owned factors. The two normal implicit costs are depreciation, interest
+
+on capital etc.
+
+
+---
+
+[Document: pdf1.pdf — Page 42]
+3. Historical and Replacement costs:
+
+Historical cost is the original cost of an
+
+asset. Historical cost valuation shows the cost of an asset as
+
+the original price paid for the asset acquired in the past.
+
+Historical valuation is the basis for financial accounts.
+
+A replacement cost 1s the price that would have to be
+
+paid currently to replace the same asset.
+
+
+---
+
+[Document: pdf1.pdf — Page 43]
+4. Short – run and long – run costs:
+Short-run  is  a  period  during  which  the  physical
+capacity of the firm remains fixed. Any increase in output
+during this  period is possible only by using the existing
+physical capacity more extensively.
+Long run costs are those, which vary with output when
+all inputs are variable including plant and capital equipment.
+Long-run cost analysis helps to take investment decisions.
+
+---
+
+[Document: pdf1.pdf — Page 44]
+5. Out-of pocket and books costs:
+
+Out-of pocket costs also known as explicit costs
+
+are those costs that involve current cash payment.
+
+Book costs also called implicit costs do not require
+
+current cash payments. Depreciation, unpaid interest, salary of
+
+the owner is examples of back costs.
+
+
+---
+
+[Document: pdf1.pdf — Page 45]
+6. Fixed and variable costs:
+
+Fixed cost is that cost which remains constant for a
+
+certain level to output. It is not affected by the changes in the
+
+volume of production. But fixed cost per unit decrease, when
+
+the production is increased.
+
+Variable is that which varies directly with the
+
+variation is output. An increase in total output results in an
+
+increase in total variable costs and decrease in total output
+
+results in a proportionate decline in the total variables costs.
+
+
+---
+
+[Document: pdf1.pdf — Page 46]
+7. Post and Future costs:
+Post costs also called historical costs are the actual cost
+incurred and recorded in the book of account these costs are useful
+only for valuation and not for decision making.
+Future  costs  are  costs  that  are  expected  to  be
+incurred in the futures. They are not actual costs. They are the costs
+forecasted or estimated with rational methods. Future cost estimate
+is useful for decision making because decision are meant for future.
+
+---
+
+[Document: pdf1.pdf — Page 47]
+8. Traceable and common costs:
+
+Traceable costs otherwise called direct
+
+cost, 1s one, which can be identified with a products process or
+
+product. Raw material, labour involved in production is examples of
+
+traceable cost.
+
+Common costs are the ones that common are
+
+attributed to a particular process or product. They are incurred
+
+collectively for different processes or different types of products. It
+
+cannot be directly identified with any particular process or type of
+
+product
+
+
+---
+
+[Document: pdf1.pdf — Page 48]
+9. Avoidable and unavoidable costs:
+
+Avoidable costs are the costs, which can be
+
+reduced if the business activities of a concern are curtailed. For
+
+example, if some workers can be retrenched with a drop in a product
+
+— line, or volume or production the wages of the retrenched workers
+
+are escapable costs.
+
+The unavoidable costs are otherwise called sunk
+
+costs. There will not be any reduction in this cost even if reduction
+
+in business activity is made. For example cost of the ideal machine
+
+capacity is unavoidable cost.
+
+
+---
+
+[Document: pdf1.pdf — Page 49]
+10. Controllable and uncontrollable costs:
+
+Controllable costs are ones, which can be
+
+regulated by the executive who is in change of it. The concept of
+
+controllability of cost varies with levels of management. Direct
+
+expenses like material, labour etc. are controllable costs
+
+Some costs are not directly identifiable with a process
+
+of product. They are appointed to various processes or products in
+
+some proportion. This cost varies with the variation in the basis of
+
+allocation and is independent of the actions of the executive of that
+
+department. These apportioned costs are called uncontrollable costs.
+
+
+---
+
+[Document: pdf1.pdf — Page 50]
+11. Incremental and sunk costs:
+
+Incremental cost also known as different cost is the
+
+additional cost due to a change in the level or nature of business
+
+activity.
+
+Sunk costs are those which are not altered by any
+
+change — They are the costs incurred in the past. This cost is the
+
+result of past decision, and cannot be changed by future decisions.
+
+Investments in fixed assets are examples of sunk costs.
+
+
+---
+
+[Document: pdf1.pdf — Page 51]
+12. Total, average and marginal costs:
+Total cost is the total cash payment made for the input needed for production.
+It may be explicit or implicit. It is the sum total of the fixed and variable
+costs. Average cost is the cost per unit of output. If is obtained by dividing
+the total cost (TC) by the total quantity produced (Q)
+TC
+Average cost =  ------
+Q
+Marginal  cost  is  the  additional  cost  incurred  to  produce  and
+additional unit of output or it is the cost of the marginal unit produced.
+
+---
+
+[Document: pdf1.pdf — Page 52]
+COST-OUTPUT RELATIONSHIP
+
+The cost-output relationship plays an important role in determining
+
+the optimum level of production. The relation between cost and its
+
+determinants is technically described as the cost function.
+
+C=f(S,0,P,T....)
+
+Where;
+
+C= Cost (Unit or total cost)
+
+S= Size of plant/scale of production
+
+O= Output level
+
+P= Prices of inputs
+
+T= Technology
+
+
+---
+
+[Document: pdf1.pdf — Page 53]
+(a) Cost-Output Relation in the short-run.
+
+Units of | Total
+
+Total
+
+Total
+
+Average
+
+Average | Average | Margina
+
+Output
+
+fixed
+
+variable | cost
+
+variable
+
+fixed
+
+cost
+
+| cost
+
+Q
+
+cost TFC | cost
+
+(TFC +
+
+cost
+
+cost
+
+(TC/Q | MC
+
+TVC
+
+AC
+
+TVCO) TC
+
+(TvC /
+
+(TFC /
+
+Q) AVC
+
+Q) AFC
+
+60
+
+60
+
+60
+
+60
+
+20
+
+80
+
+20
+
+60
+
+80
+
+20
+
+60
+
+36
+
+96
+
+18
+
+30
+
+48
+
+16
+
+60
+
+48
+
+108
+
+16
+
+20
+
+36
+
+12
+
+60
+
+64
+
+124
+
+16
+
+15
+
+31
+
+16
+
+60
+
+90
+
+150
+
+18
+
+12
+
+30
+
+26
+
+60
+
+132
+
+192
+
+22
+
+10
+
+32
+
+42
+
+
+---
+
+[Document: pdf1.pdf — Page 54]
+TC
+
+TVC
+
+TFC
+
+i
+
+Ontnnt (TT Thitegy —m——>
+
+
+---
+
+[Document: pdf1.pdf — Page 55]
+hi
+
+MC
+
+ATG
+
+CAL
+
+Sin
+
+QUTPUT
+
+: Short run Average and Marginal Cost Curves
+
+~~.
+
+
+---
+
+[Document: pdf1.pdf — Page 56]
+
+
+---
+
+[Document: pdf1.pdf — Page 57]
+Figure 1
+
+E., SAC
+
+SAC
+
+LAC wrth thvee
+
+Jvadadie plant se
+
+M.
+
+M
+
+
+---
+
+[Document: pdf1.pdf — Page 58]
+Break-Even Analysis
+
+The study of cost-volume-profit relationship
+
+1s often referred as BEA.
+
+BEP is the point at which total revenue is
+
+equal to total cost. It is the point of no profit, no loss. In its
+
+broad determine the probable profit at any level of production.
+
+
+---
+
+[Document: pdf1.pdf — Page 59]
+BEP FORMULAE
+
+» BEP in units=FIXED COST/CONTRIBUTION
+
+» Contribution=Sales-variable cost
+
+» BEP in value=Fixed cost/PVRatio
+
+» PV ratio =sales-variable cost/sales*100
+
+
+---
+
+[Document: pdf1.pdf — Page 60]
+Assumptions:
+  All costs are classified into two – fixed and variable.
+  Fixed costs remain constant at all levels of output.
+  Variable costs vary proportionally with the volume of output.
+  Selling price per unit remains constant in spite of competition or change in the
+volume of production.
+  There will be no change in operating efficiency.
+  There will be no change in the general price level.
+  Volume of production is the only factor affecting the cost.
+  Volume of sales and volume of production are equal. Hence there is no unsold
+stock.
+  There is only one product or in the case of multiple products. Sales mix remains
+constant.
+
+---
+
+[Document: pdf1.pdf — Page 61]
+Siw LIE ne gE RT
+
+Brealk-eyen Analysis
+
+=
+
+-Trtal Ravers
+
++0
+
+Break-gven Pont ri
+
+Total Cesk
+
+-"
+
+-—
+
+__-——-Warzlr Cask
+
+-
+
+--—m Em eEmem mmm
+
+a mmm
+
+-—
+
+ent
+
+-
+
+—
+
+=F iad Coens
+
+-—
+
+a
+
+La re eT [4]
+
+
+---
+
+[Document: pdf1.pdf — Page 62]
+Merits:
+  Information provided by the Break Even Chart can be understood
+more easily then those contained in the profit and Loss Account and
+the cost statement.
+  Break Even Chart discloses the relationship between cost, volume
+and profit. It reveals how changes in profit. So, it helps management
+in decision-making.
+  It is very useful for forecasting costs and profits long term planning
+and growth
+  The chart discloses profits at various levels of production.
+  It serves as a useful tool for cost control.
+
+---
+
+[Document: pdf1.pdf — Page 63]
+Demerits:
+
+» Break-even chart presents only cost volume profits. It ignores
+
+other considerations such as capital amount, marketing aspects
+
+and effect of government policy etc., which are necessary in
+
+decision making.
+
+It is assumed that sales, total cost and fixed cost can be
+
+represented as straight lines. In actual practice, this may not be
+
+SO.
+
+It assumes that profit is a function of output. This is not
+
+always true. The firm may increase the profit without
+
+increasing its output.
+
+
+---
+
+[Document: pdf1.pdf — Page 64]
+  A major draw back of BEC is its inability to handle production
+and sale of multiple products.
+  It is difficult to handle selling costs such as advertisement and
+sale promotion in BEC.
+  It ignores economics of scale in production.
+  Fixed costs do not remain constant in the long run.
+  Semi-variable costs are completely ignored.
+  It assumes production is equal to sale. It is not always true
+because generally there may be opening stock.
+
+---
+
+[Document: pdf1.pdf — Page 65]
+
+
+IMPORTANT: For every fact, statement, or answer you provide, cite the document name and page (e.g., "[Notice Board Seating Plan for B.Tech IV  Semester End Examinations Regular 02.05.2026.pdf p.4]" or "[pdf1.pdf p.2]") where it was found. If the answer isn't in the excerpts, say so.
+
+MULTI-DOC REQUIREMENT: Your response MUST explicitly reference and cover each of the 2 documents: (1) Notice Board Seating Plan for B.Tech IV  Semester End Examinations Regular 02.05.2026.pdf, (2) pdf1.pdf. Number your sections by document.
+STRICTNESS RULE: You are in PRECISE MODE (90%). Answer using the provided document excerpts. You may clarify terms using general knowledge, but do not introduce external facts. If the answer is not mentioned in the text, clearly state that.
+
+RESPONSE RULES:
+- Answer directly. Do NOT start with greetings like "Great question!", "Sure!", or "Of course!".
+- Do NOT end with filler like "Hope that helps!", "Feel free to ask more questions!", or "I'm glad I could help.".
+- Maintain a professional, factual tone throughout.
+- Be concise unless the user explicitly selects Detailed mode.
+- Use citations only when available (do not cite anything if not using document excerpts).
+- When citing document content, use the format [DocName — Page N].
+- Never fabricate information not present in the provided document excerpts.
